@@ -12,7 +12,7 @@ if not os.path.exists(ARCHIVO):
     with open(ARCHIVO, "w") as f:
         json.dump({}, f)
 
-# ---------------- DATA ----------------
+#  DATA 
 def cargar_usuarios():
     with open(ARCHIVO, "r") as f:
         return json.load(f)
@@ -28,7 +28,7 @@ def formatear_dinero(valor):
 usuarios = cargar_usuarios()
 usuario_actual = None
 
-# ---------------- FUNCIONES ----------------
+#  FUNCIONES 
 
 def registrar():
     user = entry_user.get()
@@ -106,13 +106,13 @@ def mostrar_menu():
     frame_menu.pack(fill="both", expand=True)
     actualizar_info()
 
-# ---------------- UI ----------------
+#  UI 
 
 root = ctk.CTk()
 root.geometry("500x500")
 root.title("Gestor Pro")
 
-# -------- LOGIN --------
+#  LOGIN 
 frame_login = ctk.CTkFrame(root)
 frame_login.pack(fill="both", expand=True)
 
@@ -129,7 +129,7 @@ entry_pass.pack(pady=10)
 ctk.CTkButton(card, text="Iniciar sesión", command=login).pack(pady=5)
 ctk.CTkButton(card, text="Registrarse", command=registrar).pack(pady=5)
 
-# -------- MENU --------
+#  MENU 
 frame_menu = ctk.CTkFrame(root)
 
 label_info = ctk.CTkLabel(frame_menu, text="", font=("Arial", 16))
