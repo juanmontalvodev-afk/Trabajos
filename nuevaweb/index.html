@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultureando - Agenda Cultural Apartadó</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navigator -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="Cultureando Logo" id="logo-img">
+            </div>
+            <nav class="nav" id="nav">
+                <a href="#inicio">Inicio</a>
+                <a href="#agenda">Agenda</a>
+                <a href="#mapa">Mapa</a>
+                <a href="#organizaciones">Organizaciones</a>
+                <a href="#espacios">Espacios Culturales</a>
+                <a href="#adulto-mayor">Adulto Mayor</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <img src="logo.png" alt="Cultureando Logo" class="hero-logo">
+            <h1 class="hero-title">Cultureando</h1>
+            <p class="hero-tagline">La agenda cultural y comunitaria de Apartadó en un solo lugar</p>
+            <div class="search-container">
+                <input type="text" placeholder="Buscar eventos, organizaciones, espacios..." class="search-input">
+                <button class="search-btn">Buscar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agenda Destacada Section -->
+    <section class="agenda-section" id="agenda">
+        <div class="container">
+            <h2>Agenda Destacada</h2>
+            <p class="section-subtitle">Próximos eventos en Apartadó</p>
+
+            <!-- Carrusel de actividades -->
+            <div class="carousel">
+                <button class="carousel-btn prev" onclick="moveSlide(-1)" aria-label="Evento anterior">&#10094;</button>
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carouselTrack">
+                        <div class="carousel-slide">
+                            <div class="event-card">
+                                <h3>Feria del Libro 2026</h3>
+                                <p class="event-date">15-17 de junio</p>
+                                <p class="event-location">Parque Central</p>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="event-card">
+                                <h3>Taller de Danza Folclórica</h3>
+                                <p class="event-date">20 de junio</p>
+                                <p class="event-location">Centro Cultural</p>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="event-card">
+                                <h3>Concierto de Música Tradicional</h3>
+                                <p class="event-date">25 de junio</p>
+                                <p class="event-location">Plaza de la Cultura</p>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="event-card">
+                                <h3>Exposión de Arte Local</h3>
+                                <p class="event-date">Todo junio</p>
+                                <p class="event-location">Galería Municipal</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" onclick="moveSlide(1)" aria-label="Evento siguiente">&#10095;</button>
+
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <span class="indicator active" onclick="currentSlide(1)"></span>
+                    <span class="indicator" onclick="currentSlide(2)"></span>
+                    <span class="indicator" onclick="currentSlide(3)"></span>
+                    <span class="indicator" onclick="currentSlide(4)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accesos Rápidos Section -->
+    <section class="quick-access">
+        <div class="container">
+            <h2>Accesos Rápidos</h2>
+            <div class="quick-grid">
+                <a href="#agenda" class="quick-card">
+                    <div class="quick-icon">📅</div>
+                    <h3>Ver agenda</h3>
+                </a>
+                <a href="#mapa" class="quick-card">
+                    <div class="quick-icon">🗺️</div>
+                    <h3>Explorar mapa</h3>
+                </a>
+                <a href="#organizaciones" class="quick-card">
+                    <div class="quick-icon">🏛️</div>
+                    <h3>Organizaciones</h3>
+                </a>
+                <a href="#espacios" class="quick-card">
+                    <div class="quick-icon">🏢</div>
+                    <h3>Espacios culturales</h3>
+                </a>
+                <a href="#adulto-mayor" class="quick-card">
+                    <div class="quick-icon">👵</div>
+                    <h3>Adulto mayor</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Cultureando - Apartadó, Antioquia</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
